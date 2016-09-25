@@ -1,0 +1,6 @@
+# Versions
+
+* 0.1.0 - Adding Cache which ports Guava Cache into C#
+* 0.2.0 - Adding Metrics
+* 0.3.0 - Publishing as strongly signed dll
+* 0.3.1 - Adding Optional
