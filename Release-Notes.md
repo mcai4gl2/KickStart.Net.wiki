@@ -7,4 +7,4 @@
 * 0.3.2 - Adding HashBasedTable and Safe operations on Dictionary (0.3.2.120)
 * 0.3.2.1 - Small patch to add missing Get method on ITable (0.3.2.122)
 * 0.3.2.2 - Small patch to add `SafeKeys` and `SafeValues` extensions to `IDictionary` (0.3.2.124)
-* 0.3.2.3 - Bug fix to `Optional.Equals` 
+* 0.3.2.3 - Bug fix to `Optional.Equals` (0.3.2.127)
