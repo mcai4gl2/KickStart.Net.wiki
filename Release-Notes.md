@@ -5,4 +5,4 @@
 * 0.3.0 - Publishing as strongly signed dll (0.3.0.101)
 * 0.3.1 - Adding Optional (0.3.1.108)
 * 0.3.2 - Adding HashBasedTable and Safe operations on Dictionary (0.3.2.120)
-* 0.3.2.1 - Small patch to add missing Get method on ITable
+* 0.3.2.1 - Small patch to add missing Get method on ITable (0.3.2.122)
