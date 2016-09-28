@@ -4,3 +4,4 @@
 * 0.2.0 - Adding Metrics
 * 0.3.0 - Publishing as strongly signed dll
 * 0.3.1 - Adding Optional
+* 0.3.2 - Adding HashBasedTable and Safe operations on Dictionary
